@@ -32,7 +32,9 @@
 					Shhhh. Keep your friend a secret.
 				</p>
 
-				<button>
+				<button onclick="() => {
+					document.querySelector('santa').scrollIntoView({ behavior: 'smooth' })
+				}">
 					<img src="assets/gotosanta.png">
 				</button>
 			</div>

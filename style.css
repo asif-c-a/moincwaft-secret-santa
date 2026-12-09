@@ -19,17 +19,11 @@ body {
 h2 {
     font-family: 'Minecraft Ten';
     font-size: 56px;
-
-    padding: 0;
-    margin: 0;
 }
 
 p {
     font-family: 'Minecraft Seven';
     font-size: 28px;
-
-    padding: 0;
-    margin: 0;
 }
 
 button {

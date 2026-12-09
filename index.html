@@ -3,7 +3,16 @@
 		<title>Moincwaft Secret Santa</title>
 
 		<link href="style.css" rel="stylesheet">
-		<script src="script.js" defer></script>
+
+		<script type="importmap">
+		{
+			"imports": {
+				"firebase/app": "https://www.gstatic.com/firebasejs/11.1.0/firebase-app.js",
+				"firebase/firestore": "https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js"
+			}
+		}
+		</script>
+		<script type="module" src="script.js" defer></script>
 	</head>
 	<body>
 		<div class="tile hero">
@@ -19,8 +28,7 @@
 					Gift a Friend!
 				</h2>
 				<p>
-					Tis' the season of giving. So secretly gift a friend!<br>
-					Ask Santa for your friend.<br><br>
+					Tis' the season of giving. So secretly gift a friend! Ask Santa for your friend.<br><br>
 					Shhhh. Keep your friend a secret.
 				</p>
 

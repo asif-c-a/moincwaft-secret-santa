@@ -2,6 +2,8 @@
 	<head>
 		<title>Moincwaft Secret Santa</title>
 
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		
 		<link href="style.css" rel="stylesheet">
 
 		<script type="importmap">
@@ -32,9 +34,7 @@
 					Shhhh. Keep your friend a secret.
 				</p>
 
-				<button onclick="() => {
-					document.querySelector('santa').scrollIntoView({ behavior: 'smooth' })
-				}">
+				<button type="button" onclick="document.querySelector('.santa').scrollIntoView({ behavior: 'smooth' })">
 					<img src="assets/gotosanta.png">
 				</button>
 			</div>

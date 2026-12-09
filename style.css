@@ -149,3 +149,95 @@ input[type="text"] {
 
     box-sizing: border-box;
 }
+
+@media screen and (max-width: 768px) {
+    h2 {
+        font-size: 36px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    input[type="text"] {
+        font-size: 18px;
+        margin-top: 20px;
+    }
+
+    .tile {
+        height: auto;
+        min-height: auto;
+    }
+
+    .hero {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 0;
+    }
+
+    .hero img {
+        width: 100%;
+        height: auto;
+        max-height: 35vh;
+        margin: 0;
+        padding: 0;
+        object-fit: contain;
+        display: block;
+    }
+
+    .description {
+        flex-direction: column;
+        padding: 8% 6%;
+        text-align: center;
+    }
+
+    .description .giftingimg {
+        width: 55%;
+        max-width: 220px;
+        margin-bottom: 15px;
+    }
+
+    .description .giftingdesc {
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .description .giftingdesc button {
+        width: 50%;
+        max-width: 180px;
+        margin-top: 15px;
+    }
+
+    .santa {
+        flex-direction: column-reverse;
+        min-height: 100vh;
+        padding: 12% 6%;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .santa .santaimg {
+        width: 50%;
+        max-width: 200px;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .santa .santaimg img {
+        width: 100%;
+        height: auto;
+    }
+
+    .santa .santadesc {
+        width: 100%;
+        padding-right: 0;
+    }
+
+    .santa .santadesc .inputs button {
+        height: 48px;
+        margin-top: 20px;
+    }
+}
